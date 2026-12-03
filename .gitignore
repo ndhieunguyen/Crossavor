@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Crossavor generated caches, outputs, and logs
+features/*.npz
+features/dry_run/
+!features/tyche_k9_smiles_mapping.json
+results/
+report/
+logs/
+*.pt
+*.pth

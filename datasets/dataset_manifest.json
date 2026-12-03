@@ -1,0 +1,83 @@
+{
+  "dataset_name": "Crossavor_GoldStandard_Benchmark",
+  "description": "Curated multi-label taste peptide dataset with non-redundant homology graph partitioning (0 shared 4-mers, 0 shared 5-mers, 0 nested substrings >= 3 AA, 0 pairs >= 70% identity) and homology-grouped 5-fold cross-validation.",
+  "date_created": "2026-11-25",
+  "total_samples": 1113,
+  "train_samples": 947,
+  "test_samples": 166,
+  "test_split_ratio": 0.1491,
+  "cv_folds": 5,
+  "cv_fold_sizes": [
+    209,
+    175,
+    186,
+    185,
+    192
+  ],
+  "taste_distributions": {
+    "bitter": {
+      "overall_pos": 531,
+      "overall_pct": 47.71,
+      "train_pos": 455,
+      "train_pct": 48.05,
+      "test_pos": 76,
+      "test_pct": 45.78
+    },
+    "umami": {
+      "overall_pos": 573,
+      "overall_pct": 51.48,
+      "train_pos": 479,
+      "train_pct": 50.58,
+      "test_pos": 94,
+      "test_pct": 56.63
+    },
+    "sweet": {
+      "overall_pos": 156,
+      "overall_pct": 14.02,
+      "train_pos": 132,
+      "train_pct": 13.94,
+      "test_pos": 24,
+      "test_pct": 14.46
+    },
+    "sour": {
+      "overall_pos": 199,
+      "overall_pct": 17.88,
+      "train_pos": 169,
+      "train_pct": 17.85,
+      "test_pos": 30,
+      "test_pct": 18.07
+    },
+    "salty": {
+      "overall_pos": 140,
+      "overall_pct": 12.58,
+      "train_pos": 118,
+      "train_pct": 12.46,
+      "test_pos": 22,
+      "test_pct": 13.25
+    }
+  },
+  "length_distributions": {
+    "is_short": {
+      "train_pct": 40.34,
+      "test_pct": 48.8
+    },
+    "is_medium": {
+      "train_pct": 36.22,
+      "test_pct": 31.93
+    },
+    "is_long": {
+      "train_pct": 23.44,
+      "test_pct": 19.28
+    }
+  },
+  "audit_verification": {
+    "exact_overlap": 0,
+    "shared_k4_peptides": 0,
+    "shared_k5_peptides": 0,
+    "nested_sub3_peptides": 0,
+    "semi70_peptides": 0,
+    "homology_ge70_pairs": 0,
+    "max_identity_observed": 0.6667,
+    "cv_cluster_overlap": 0
+  }
+}
